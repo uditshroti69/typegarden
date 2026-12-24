@@ -2,7 +2,7 @@
 
 Type, and a garden grows from your letters.
 
-**Live demo:** https://type-garden.vercel.app
+**Live demo:** https://typegarden-umber.vercel.app
 
 ## What it does
 Type Garden is a playful typing toy. As you type, stems and flowers grow from your letters on a black canvas. Space cuts the stems, backspace withers them. It turns plain typing into a small living garden.
