@@ -1,6 +1,7 @@
-lib/site-content.ts linguist-language=TypeScript linguist-generated=false
-app/globals.css linguist-language=CSS
-package-lock.json linguist-generated=true
-*.ts linguist-language=TypeScript
-*.tsx linguist-language=TypeScript
-*.css linguist-language=CSS
+*.ts linguist-language=TypeScript linguist-detectable=true
+*.tsx linguist-language=TypeScript linguist-detectable=true
+*.css linguist-language=CSS linguist-detectable=true
+*.html linguist-generated=true linguist-detectable=false
+package-lock.json linguist-generated=true linguist-detectable=false
+source.txt linguist-generated=true linguist-detectable=false
+_vercel/** linguist-generated=true linguist-detectable=false
