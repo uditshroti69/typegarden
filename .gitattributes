@@ -1,6 +1,6 @@
-# Ported single-file markup/logic and styles: exclude from language stats
-lib/site-content.ts linguist-generated=true
-app/globals.css linguist-generated=true
+lib/site-content.ts linguist-language=TypeScript linguist-generated=false
+app/globals.css linguist-language=CSS
 package-lock.json linguist-generated=true
 *.ts linguist-language=TypeScript
 *.tsx linguist-language=TypeScript
+*.css linguist-language=CSS
